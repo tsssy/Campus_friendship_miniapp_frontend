@@ -1,0 +1,49 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "首页"
+			}
+		},
+		{
+			"path": "pages/login/login",
+			"style": {
+				"navigationBarTitleText": "登录",
+				"navigationStyle": "custom"
+			}
+        },
+        {
+            "path": "pages/forum/index",
+            "style": {
+                "navigationBarTitleText": "生活圈"
+            }
+        },
+        {
+            "path": "pages/forum/detail",
+            "style": {
+                "navigationBarTitleText": "帖子详情"
+            }
+        },
+        {
+            "path": "pages/forum/create",
+            "style": {
+                "navigationBarTitleText": "发布帖子"
+            }
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "微信登录小程序",
+		"navigationBarBackgroundColor": "#FFF",
+		"backgroundColor": "#F8F8F8"
+	},
+	"condition": {
+		"current": 0,
+		"list": [{
+			"name": "",
+			"path": "",
+			"query": ""
+		}]
+	}
+}
